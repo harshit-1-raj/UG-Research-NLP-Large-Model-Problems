@@ -1,8 +1,8 @@
 # NLP Problems when Training Large Models
 
 ## Team Members
-- Chirag Khola (E23CSEU2087)
 - Harshit Raj (E23CSEU2085)
+- Chirag Khola (E23CSEU2087)
 - Uttkarsh Thakur (E23CSEU2075)
 - Abhishek Yadav (E23CSEU2081)
 
